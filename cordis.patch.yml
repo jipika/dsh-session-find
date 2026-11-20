@@ -1,0 +1,5 @@
+# dsh-session-find patch: /find slash command + session_find agent tool.
+# `name`/`id` MUST equal package.json's name.
+- insert:
+    - id: dsh-session-find
+      name: dsh-session-find

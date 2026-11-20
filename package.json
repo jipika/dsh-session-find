@@ -1,0 +1,33 @@
+{
+  "name": "dsh-session-find",
+  "icon": "./assets/icon.svg",
+  "version": "0.1.0",
+  "description": "按会话 ID 一键解析对话流：/find <会话ID> 命令 + session_find agent 工具（列最近会话 / 读完整对话流），只读，走宿主 sessionQuery 公开契约。",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "session-id",
+    "conversation",
+    "slash-command"
+  ],
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node --check lib/index.js && node test-self.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
