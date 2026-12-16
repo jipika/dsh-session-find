@@ -2,4 +2,4 @@
 # `name`/`id` MUST equal package.json's name.
 - insert:
     - id: dsh-session-find
-      name: dsh-session-find
+      name: '@jipika/dsh-session-find'

@@ -1,5 +1,5 @@
 {
-  "name": "dsh-session-find",
+  "name": "@jipika/dsh-session-find",
   "icon": "./assets/icon.svg",
   "version": "0.1.0",
   "description": "按会话 ID 一键解析对话流：/find <会话ID> 命令 + session_find agent 工具（列最近会话 / 读完整对话流），只读，走宿主 sessionQuery 公开契约。",
@@ -29,5 +29,17 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-session-find.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-session-find#readme",
+  "files": [
+    "lib",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ]
 }
